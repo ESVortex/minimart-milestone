@@ -16,7 +16,6 @@ export const getStore = (id) => api.get(`/stores/${id}`);
 export const createStore = (d) => api.post("/stores", d);
 export const updateStore = (id, d) => api.put(`/stores/${id}`, d);
 export const deleteStore = (id) => api.delete(`/stores/${id}`);
-
 // MANAGERS (joined with store name)
 export const listManagers = async () => {
   const r = await api.get("/managers?include=store");
